@@ -18,7 +18,8 @@ Great! Getting started with the Raspberry Pi Pico WH is an exciting journey. Her
    - On Linux Mint I was able to just do:
 ```sudo apt update
 sudo apt upgrade
-sudo apt install thonny```
+sudo apt install thonny
+```
 
 2. **Connect Your Pico WH:**
    - Hold down the BOOTSEL button on your Pico WH while plugging it into your computer using the Micro USB cable.
