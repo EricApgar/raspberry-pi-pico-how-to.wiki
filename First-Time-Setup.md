@@ -29,6 +29,8 @@ sudo apt install thonny
 
 3. **Install MicroPython:**
    - Download the latest MicroPython UF2 file from the Raspberry Pi website [here](https://micropython.org/download/RPI_PICO_W/).
+      * Make sure that you grab the right version of MicroPython as it corresponds to your specific board. The link above is for the Pico W which is different than the Pico. Going to the MicroPython downloads page and finding your device is the best way to be sure you have the right software.
+      * If you grab the wrong one, it's possible that certain aspects will still work while others will be broken. I mistakenly used the regular Pico UF2 package instead of the Pico W at first and flashing an external LED via a random GPIO pin worked but flashing the onboard LED didn't.
    - Drag and drop the UF2 file onto the "RPI-RP2" drive. The Pico will reboot and appear as a serial device.
 
 ### Step 3: Write the Code
