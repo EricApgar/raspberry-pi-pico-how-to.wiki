@@ -24,6 +24,7 @@ Yes, you can use Visual Studio Code (VS Code) to program your Raspberry Pi Pico 
 1. **Download MicroPython UF2:**
    - If you haven't already, download the latest MicroPython UF2 file from [here](https://micropython.org/download/rp2-pico/).
    - Hold down the BOOTSEL button on your Pico WH while plugging it into your computer.
+      * Make sure that the cable connecting the pico to your computer is capable of data transfer and not just power charging. I don't know how to test this other than if the pico shows up on the computer then it's the right type cable, and if doesn't then it's the wrong type of cable.
    - Drag and drop the UF2 file onto the "RPI-RP2" drive. The Pico will reboot as a serial device.
 
 ### Step 5: Configure VS Code for Pico
