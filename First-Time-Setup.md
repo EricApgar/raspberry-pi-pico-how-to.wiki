@@ -87,3 +87,56 @@ sudo apt install thonny
 - [MicroPython Documentation](https://docs.micropython.org/en/latest/rp2/quickref.html)
 
 This should get you started with your Raspberry Pi Pico WH. Enjoy experimenting!
+
+
+The error you’re encountering indicates that your user does not have the necessary permissions to access the serial port `/dev/ttyACM0`. This is a common issue on Linux systems, and it can be resolved by adding your user to the `dialout` group, which grants the necessary permissions.
+
+Here are the steps to resolve this issue:
+
+### Step 1: Add Your User to the Dialout Group
+
+1. **Open a Terminal:**
+   - You can open a terminal window by pressing `Ctrl+Alt+T`.
+
+2. **Add Your User to the Dialout Group:**
+   - Run the following command, replacing `<username>` with your actual username:
+     ```bash
+     sudo usermod -a -G dialout <username>
+     ```
+
+     For example, if your username is `john`, you would run:
+     ```bash
+     sudo usermod -a -G dialout john
+     ```
+
+3. **Reboot Your System:**
+   - To apply the changes, you need to reboot your system. You can do this by running:
+     ```bash
+     sudo reboot
+     ```
+
+### Step 2: Verify the Changes
+
+1. **After Rebooting:**
+   - Once your system has rebooted, open a terminal again and run the following command to verify that you are now a member of the `dialout` group:
+     ```bash
+     groups
+     ```
+
+   - Look for `dialout` in the list of groups. If it’s there, you have the necessary permissions.
+
+### Step 3: Connect to the Pico in Thonny
+
+1. **Open Thonny:**
+   - Launch Thonny after rebooting your system.
+
+2. **Select the Interpreter:**
+   - Go to `Run -> Select Interpreter` and choose "MicroPython (Raspberry Pi Pico)".
+
+3. **Verify the Serial Port:**
+   - Make sure the serial port is correctly set to `/dev/ttyACM0` or the appropriate port for your device.
+
+4. **Run Your Code:**
+   - You should now be able to connect to your Pico and run your code without encountering the permission denied error.
+
+By following these steps, you should be able to resolve the permission issue and successfully connect to your Raspberry Pi Pico using Thonny.
