@@ -16,7 +16,8 @@ Great! Getting started with the Raspberry Pi Pico WH is an exciting journey. Her
    - Thonny is a popular Python IDE that supports the Raspberry Pi Pico.
    - Download and install Thonny from [here](https://thonny.org/).
    - On Linux Mint I was able to just do:
-```sudo apt update
+```
+sudo apt update
 sudo apt upgrade
 sudo apt install thonny
 ```
