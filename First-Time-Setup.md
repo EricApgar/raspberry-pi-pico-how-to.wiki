@@ -24,7 +24,7 @@ sudo apt install thonny
 
 2. **Connect Your Pico WH:**
    - Hold down the BOOTSEL button on your Pico WH while plugging it into your computer using the Micro USB cable.
-      * Make sure that the cable connecting the pico to your computer is capable of data transfer and not just power charging. I don't know how to test this other than if the pico shows up on the computer then it's the right type cable, and if doesn't then it's the wrong type of cable.
+      * Make sure that the cable connecting the pico to your computer is capable of data transfer and not just power charging. I don't know how to test this other than if the pico shows up on the computer then it's the right type of cable, and if doesn't then it's the wrong type of cable.
    - Release the BOOTSEL button after connecting. Your Pico should appear as a USB mass storage device named "RPI-RP2".
 
 3. **Install MicroPython:**
