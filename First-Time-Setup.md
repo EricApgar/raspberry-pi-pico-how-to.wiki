@@ -28,7 +28,7 @@ sudo apt install thonny
    - Release the BOOTSEL button after connecting. Your Pico should appear as a USB mass storage device named "RPI-RP2".
 
 3. **Install MicroPython:**
-   - Download the latest MicroPython UF2 file from the Raspberry Pi website [here](https://micropython.org/download/rp2-pico/).
+   - Download the latest MicroPython UF2 file from the Raspberry Pi website [here](https://micropython.org/download/RPI_PICO_W/).
    - Drag and drop the UF2 file onto the "RPI-RP2" drive. The Pico will reboot and appear as a serial device.
 
 ### Step 3: Write the Code
