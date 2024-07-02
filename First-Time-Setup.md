@@ -15,6 +15,7 @@ Great! Getting started with the Raspberry Pi Pico WH is an exciting journey. Her
 1. **Install Thonny IDE:**
    - Thonny is a popular Python IDE that supports the Raspberry Pi Pico.
    - Download and install Thonny from [here](https://thonny.org/).
+   - On Linux Mint I was able to just do ```sudo apt update``` and then ```sudo install thonny```.
 
 2. **Connect Your Pico WH:**
    - Hold down the BOOTSEL button on your Pico WH while plugging it into your computer using the Micro USB cable.
