@@ -46,7 +46,8 @@ sudo apt install thonny
      from machine import Pin
      from time import sleep
 
-     led = Pin(25, Pin.OUT)  # Built-in LED on the Pico WH
+     led = Pin('LED', Pin.OUT)  # Built-in LED on the Pico WH
+     # led = Pin(15, Pin.OUT)  # GPIO Pin 15 (bottom left pin on board).
 
      while True:
          led.on()
@@ -54,7 +55,7 @@ sudo apt install thonny
          led.off()
          sleep(1)
      ```
-
+   - Note that when referring to the onboard LED you have to call it via "LED" instead of the pin number, which is how you would normally reference any of the other GPIO pins.
 4. **Save and Run:**
    - Save the file on the Pico with a name like `main.py`.
    - Click the "Run" button (green play button) in Thonny to execute the code.
