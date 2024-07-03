@@ -55,7 +55,7 @@ sudo apt install thonny
          led.off()
          sleep(1)
      ```
-   - Note that when referring to the onboard LED you have to call it via "LED" instead of the pin number, which is how you would normally reference any of the other GPIO pins.
+   - Note that when referring to the onboard LED you have to call it via "LED" instead of the pin number, which is how you would normally reference any of the other GPIO pins (see [this](https://forums.raspberrypi.com/viewtopic.php?t=336836) issue).
 4. **Save and Run:**
    - Save the file on the Pico with a name like `main.py`.
    - Click the "Run" button (green play button) in Thonny to execute the code.
